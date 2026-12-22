@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Price_Validation</fullName>
+    <active>true</active>
+    <description>Ensures that product pricing is greater than zero.</description>
+    <errorConditionFormula>Price__c &lt;= 0</errorConditionFormula>
+    <errorDisplayField>Price__c</errorDisplayField>
+    <errorMessage>Product price must be greater than zero.</errorMessage>
+</ValidationRule>

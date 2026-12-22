@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Purchases_Validation</fullName>
+    <active>true</active>
+    <description>Prevents negative customer purchase totals.</description>
+    <errorConditionFormula>Total_Purchases__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>Total_Purchases__c</errorDisplayField>
+    <errorMessage>Total purchases cannot be negative.</errorMessage>
+</ValidationRule>

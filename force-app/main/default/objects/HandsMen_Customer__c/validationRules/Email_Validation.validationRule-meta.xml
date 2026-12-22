@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email_Validation</fullName>
+    <active>true</active>
+    <description>Ensures customers provide a valid Gmail address.</description>
+    <errorConditionFormula>NOT(
+    RIGHT(LOWER(Email__c), 10) = &quot;@gmail.com&quot;
+)</errorConditionFormula>
+    <errorMessage>Please fill Correct Gmail.</errorMessage>
+</ValidationRule>

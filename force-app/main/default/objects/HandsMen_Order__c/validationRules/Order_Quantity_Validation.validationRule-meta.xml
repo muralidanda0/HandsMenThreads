@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order_Quantity_Validation</fullName>
+    <active>true</active>
+    <description>Prevents orders from having negative quantities.</description>
+    <errorConditionFormula>Quantity__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>Quantity__c</errorDisplayField>
+    <errorMessage>Order quantity cannot be negative.</errorMessage>
+</ValidationRule>
