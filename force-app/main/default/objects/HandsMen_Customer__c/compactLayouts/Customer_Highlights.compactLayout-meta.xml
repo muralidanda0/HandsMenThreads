@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Highlights</fullName>
+    <fields>Name</fields>
+    <fields>Phone__c</fields>
+    <fields>Email__c</fields>
+    <fields>Loyalty_Status__c</fields>
+    <fields>Total_Purchases__c</fields>
+    <label>Customer Highlights</label>
+</CompactLayout>
