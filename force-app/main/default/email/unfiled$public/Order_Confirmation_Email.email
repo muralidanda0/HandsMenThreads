@@ -1,0 +1,21 @@
+<html>
+<body style="font-family: Arial, sans-serif;">
+    <h2>HandsMen Threads</h2>
+
+    <p>Dear Customer,</p>
+
+    <p>We are pleased to inform you that your order
+    has been successfully confirmed.</p>
+
+    <p><b>Order Number:</b> {!HandsMen_Order__c.Name}</p>
+    <p><b>Quantity:</b> {!HandsMen_Order__c.Quantity__c}</p>
+    <p><b>Total Amount:</b> INR {!HandsMen_Order__c.Total_Amount__c}</p>
+
+    <p>Thank you for shopping with HandsMen Threads.
+    We appreciate your trust and support.</p>
+
+    <p>Best Regards,<br>
+    Sales Team<br>
+    HandsMen Threads</p>
+</body>
+</html>

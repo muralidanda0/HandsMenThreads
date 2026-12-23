@@ -1,0 +1,23 @@
+<html>
+<body style="font-family: Arial, sans-serif;">
+    <h2>HandsMen Threads Loyalty Program</h2>
+
+    <p>Dear {!HandsMen_Customer__c.Full_Name__c},</p>
+
+    <p>Congratulations! Your loyalty membership
+    status has been upgraded.</p>
+
+    <p><b>New Loyalty Status:</b>
+    {!HandsMen_Customer__c.Loyalty_Status__c}</p>
+
+    <p><b>Total Purchases:</b>
+    INR {!HandsMen_Customer__c.Total_Purchases__c}</p>
+
+    <p>Thank you for being a valued customer.
+    We look forward to serving you again.</p>
+
+    <p>Best Regards,<br>
+    Customer Relations Team<br>
+    HandsMen Threads</p>
+</body>
+</html>

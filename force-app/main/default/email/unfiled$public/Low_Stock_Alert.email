@@ -1,0 +1,15 @@
+Dear Inventory Team,
+
+The stock quantity for the following inventory record 
+has fallen below the minimum threshold of 5 units.
+
+Inventory Number: {!Inventory__c.Name}
+Warehouse: {!Inventory__c.Warehouse__c}
+Available Stock: {!Inventory__c.Stock_Quantity__c}
+Stock Status: {!Inventory__c.Stock_Status__c}
+
+Please arrange for replenishment to prevent stockouts.
+
+Best Regards,
+HandsMen Threads
+Inventory Management System

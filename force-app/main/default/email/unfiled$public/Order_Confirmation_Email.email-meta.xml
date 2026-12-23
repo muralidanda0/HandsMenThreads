@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Notifies customers when their orders are confirmed.</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Order Confirmation Email</name>
+    <style>none</style>
+    <subject>Your Order has been Confirmed!</subject>
+    <textOnly>HandsMen Threads
+
+Dear Customer,
+
+We are pleased to inform you that your order has been successfully confirmed.
+
+Order Number: {!HandsMen_Order__c.Name}
+
+Quantity: {!HandsMen_Order__c.Quantity__c}
+
+Total Amount: INR {!HandsMen_Order__c.Total_Amount__c}
+
+Thank you for shopping with HandsMen Threads. We appreciate your trust and support.
+
+Best Regards,
+Sales Team
+HandsMen Threads</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

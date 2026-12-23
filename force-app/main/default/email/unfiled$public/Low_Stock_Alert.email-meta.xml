@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Notifies the inventory team when stock falls below the minimum threshold.</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Low Stock Alert</name>
+    <style>none</style>
+    <subject>Urgent: Low Stock Alert – HandsMen Threads</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>
