@@ -3,7 +3,17 @@
     <fullName>Total_Amount</fullName>
     <active>true</active>
     <description>Prevents invalid or non-positive order amounts.</description>
-    <errorConditionFormula>Total_Amount__c &lt;= 0</errorConditionFormula>
+    <errorConditionFormula>OR(
+    ISBLANK(Total_Amount__c),
+    AND(
+        ISPICKVAL(Status__c, &quot;Rejection&quot;),
+        Total_Amount__c &lt;&gt; 0
+    ),
+    AND(
+        NOT(ISPICKVAL(Status__c, &quot;Rejection&quot;)),
+        Total_Amount__c &lt;= 0
+    )
+)</errorConditionFormula>
     <errorDisplayField>Total_Amount__c</errorDisplayField>
-    <errorMessage>Please Enter Correct Amount</errorMessage>
+    <errorMessage>Total amount must be positive for active orders and zero for rejected orders.</errorMessage>
 </ValidationRule>

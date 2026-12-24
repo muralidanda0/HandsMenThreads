@@ -3,6 +3,9 @@
     <fullName>Stock_Quantity</fullName>
     <active>true</active>
     <description>Prevents inventory records from containing zero or negative stock quantities.</description>
-    <errorConditionFormula>Stock_Quantity__c &lt;= 0</errorConditionFormula>
-    <errorMessage>The inventory count must be greater than zero.</errorMessage>
+    <errorConditionFormula>OR(
+    ISBLANK(Stock_Quantity__c),
+    Stock_Quantity__c &lt; 0
+)</errorConditionFormula>
+    <errorMessage>Stock quantity must be zero or greater.</errorMessage>
 </ValidationRule>
