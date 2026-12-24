@@ -18,9 +18,17 @@ public without sharing class CustomerLoyaltyService {
             }
         }
 
+            reconcileCustomers(customerIds);
+}
+
+public static void reconcileCustomers(
+    Set<Id> customerIds
+) {
+        
         if (customerIds.isEmpty()) {
             return;
         }
+        
 
         List<HandsMen_Customer__c> customers = [
             SELECT Id, Total_Purchases__c, Loyalty_Status__c
